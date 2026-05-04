@@ -24,4 +24,6 @@ This project is a Trip Management System developed in Java using GUI (Swing). It
 - Java JDK 8 or above
 
 ## Author
-Your Name + Group Members
+-Maimoona Naeem
+-Manaal Amir
+-Zarish Imran
